@@ -350,3 +350,43 @@ hr { border-color:#52608b; opacity:1; }
     .pf-lightbox-next { right: .15rem; }
     .pf-lightbox-close { right: .15rem; }
 }
+
+/* Homepage reference scene: edge-to-edge midnight pixel landscape */
+.pf-hero.pf-night-scene {
+    width:100%;
+    max-width:100%;
+    min-height:0;
+    margin:0;
+    padding:0;
+    overflow:hidden;
+    background:#020208;
+    border:0;
+    border-radius:0;
+    box-shadow:none;
+    position:relative;
+}
+.pf-night-scene img {
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    image-rendering:pixelated;
+}
+.pf-scene-link {
+    position:absolute;
+    right:1rem;
+    bottom:1rem;
+    padding:.55rem .8rem;
+    color:#dce0ff;
+    background:#080b20;
+    border:2px solid #555ee6;
+    font:700 .8rem "Courier New",monospace;
+    text-decoration:none;
+    opacity:0;
+    transition:opacity .15s ease;
+}
+.pf-night-scene:hover .pf-scene-link,
+.pf-night-scene:focus-within .pf-scene-link { opacity:1; }
+@media (max-width:575.98px) {
+    .pf-scene-link { opacity:1; right:.5rem; bottom:.5rem; font-size:.7rem; }
+}
