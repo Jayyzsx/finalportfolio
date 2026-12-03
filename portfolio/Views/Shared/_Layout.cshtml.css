@@ -1,0 +1,17 @@
+/* Shared layout fallback styles — coordinated with the global RPG theme. */
+a.navbar-brand { white-space:normal; text-align:center; word-break:break-word; }
+a { color:#75dcff; }
+a:hover { color:#ffd34d; }
+.btn-primary {
+    color:#fff; background-color:#273b69; border-color:#7b96d8;
+}
+.nav-pills .nav-link.active,.nav-pills .show > .nav-link {
+    color:#fff; background-color:#273b69; border-color:#7b96d8;
+}
+.border-top { border-top:1px solid #52608b !important; }
+.border-bottom { border-bottom:1px solid #52608b !important; }
+.box-shadow { box-shadow:5px 5px 0 #030611; }
+button.accept-policy { font-size:1rem; line-height:inherit; }
+.footer {
+    position:relative; bottom:auto; width:100%; white-space:normal; line-height:1.5;
+}

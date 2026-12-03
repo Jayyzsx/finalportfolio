@@ -1,0 +1,80 @@
+@{
+    // Which side are we on? The editor pages live in the "Editor" area.
+    var inEditor = (string?)ViewContext.RouteData.Values["area"] == "Editor";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@(ViewData["Title"] is string pageTitle && pageTitle != "PORTFOLIO" ? pageTitle + " · PORTFOLIO" : "PORTFOLIO")</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="@(inEditor ? "side-editor" : "side-viewer")">
+    <a class="pf-skip-link" href="#main-content">Skip to main content</a>
+    <header>
+        <nav class="navbar navbar-expand-md pf-nav">
+            <div class="container">
+                <a class="pf-brand" asp-area="" asp-controller="Home" asp-action="Index" aria-label="Portfolio home">
+                    <span class="pf-soul" aria-hidden="true">♥</span>
+                    <span class="pf-brand-title">PORTFOLIO</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                        aria-controls="menu" aria-expanded="false" aria-label="Menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div id="menu" class="collapse navbar-collapse">
+                    <ul class="navbar-nav me-auto">
+                        @if (inEditor)
+                        {
+                            <li class="nav-item"><a class="nav-link" asp-area="Editor" asp-controller="Courses" asp-action="Index">Courses</a></li>
+                            <li class="nav-item"><a class="nav-link" asp-area="Editor" asp-controller="Projects" asp-action="Index">Projects</a></li>
+                        }
+                        else
+                        {
+                            <li class="nav-item"><a class="nav-link" asp-area="" asp-controller="Courses" asp-action="Index">Courses</a></li>
+                        }
+                    </ul>
+                    <div class="d-flex align-items-center gap-2">
+                        @if (inEditor)
+                        {
+                            <a class="btn btn-sm btn-outline-light" asp-area="" asp-controller="Courses" asp-action="Index">👁 Viewer side</a>
+                        }
+                        else
+                        {
+                            <a class="btn btn-sm btn-warning" asp-area="Editor" asp-controller="Courses" asp-action="Index">✏ Editor side</a>
+                        }
+                        @if (User.Identity?.IsAuthenticated == true)
+                        {
+                            <form asp-area="" asp-controller="Account" asp-action="Logout" method="post" class="m-0">
+                                <button type="submit" class="btn btn-sm btn-outline-light">Sign out</button>
+                            </form>
+                        }
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main id="main-content" class="container pf-main" role="main" tabindex="-1">
+        @if (TempData["Message"] is string message)
+        {
+            <div class="alert alert-success pf-flash" role="status">✔ @message</div>
+        }
+        @RenderBody()
+    </main>
+
+    <footer class="pf-footer">
+        <div class="container text-center py-3">
+            &copy; 2026 VJ V. Cacho · BSIT 1 · ICB1 · Built with ASP.NET Core MVC and PostgreSQL
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
