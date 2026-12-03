@@ -1,25 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
-<title id="title">Animated pixel portfolio scene</title><desc id="desc">Retro pixel-art adventurer, pulsing red heart, sparkling stars and open book.</desc>
-<style>
-.pixel{shape-rendering:crispEdges}.star{fill:#e9eaff;animation:twinkle 1.4s steps(2,end) infinite alternate}.heart{fill:#ff344d;transform-box:fill-box;transform-origin:center;animation:beat .85s steps(2,end) infinite}.float{animation:float 1.8s steps(3,end) infinite}
-@keyframes beat{to{transform:scale(1.2)}}@keyframes twinkle{to{opacity:.2}}@keyframes float{50%{transform:translateY(-7px)}}
-text{font-family:monospace;font-weight:bold;letter-spacing:7px;fill:#fff}
-</style>
-<rect width="960" height="360" rx="18" fill="#080d1b"/>
-<path d="M34 78V35H926V78M34 282v43h892v-43" fill="none" stroke="#414b80" stroke-width="4" stroke-dasharray="12 7"/>
-<g class="pixel star"><path d="M92 106h8v24h-8zM84 114h24v8H84zM855 92h8v24h-8zM847 100h24v8h-24zM740 292h8v20h-8zM734 298h20v8h-20z"/></g>
-<g class="pixel float" transform="translate(110 145)">
-<path fill="#171e3b" d="M35 0h45v10H35zM20 10h15v15H20zM80 10h15v15H80zM10 25h90v15H10zM0 40h110v60H0zM15 100h80v15H15zM25 115h20v40H25zM70 115h20v40H70z"/>
-<path fill="#b7c5ff" d="M35 0h45v8H35zM20 10h15v15H20zM80 10h15v15H80zM10 25h15v15H10zM95 25h15v15H95zM0 40h10v45H0zM100 40h10v45h-10z"/>
-<path fill="#32447c" d="M10 48h90v44H10z"/><path fill="#d8ddff" d="M22 54h66v8H22zM22 70h66v8H22z"/>
-<path fill="#b13b91" d="M18 88h74v12H18z"/><path fill="#344d9a" d="M15 100h80v15H15z"/><path fill="#b7c5ff" d="M25 115h20v40H25zM70 115h20v40H70z"/>
-</g>
-<g class="heart" transform="translate(480 80)"><path d="M0 12h12V0h24v12h12v24H36v12H12V36H0z"/></g>
-<g class="pixel" transform="translate(770 132)">
-<path fill="#dce5ff" d="M0 0h48v8H8v64H0zM56 8h40v-8h8v72h-8V16H56z"/><path fill="#273969" d="M8 12h36v52H8zM60 12h36v52H60z"/>
-<path fill="none" stroke="#dce5ff" stroke-width="5" d="M14 24q14-8 28 2M14 38q14-8 28 2M66 26q14-8 24-2M66 40q14-8 24-2M52 8v64"/>
-</g>
-<text x="480" y="220" font-size="55" text-anchor="middle">PORTFOLIO</text>
-<path d="M40 326h880" stroke="#5263a4" stroke-width="5" stroke-dasharray="8 8"/>
-<g fill="#ffc629"><path d="M215 282h8v8h-8zM230 292h8v8h-8zM720 276h8v8h-8zM735 286h8v8h-8z"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 332" role="img" aria-labelledby="title desc">
+<title id="title">Pixel portfolio night</title><desc id="desc">A pixel adventurer among glowing flowers looks toward a floating open book beneath a starry night sky.</desc>
+<style>.p{shape-rendering:crispEdges}.tw{animation:twinkle 1.7s steps(2,end) infinite alternate}.tw2{animation:twinkle 1.2s steps(2,end) .4s infinite alternate}.book{animation:float 2s steps(3,end) infinite}@keyframes twinkle{to{opacity:.18}}@keyframes float{50%{transform:translateY(-3px)}}</style>
+<rect width="504" height="332" fill="#020208"/><path d="M95 66H466V218H95" fill="none" stroke="#171b65"/>
+<g fill="#565ce9"><path class="tw" d="M58 77h4v9h-4zM54 81h12v4H54zM60 73h3v17h-3zM49 85h22v3H49z"/><path class="tw2" d="M195 87h4v19h-4zM188 95h18v4h-18zM350 98h3v14h-3zM344 103h15v3h-15zM435 87h4v18h-4zM429 94h16v4h-16z"/><path class="tw" d="M404 94h3v12h-3zM399 99h13v3h-13zM389 91h3v7h-3zM387 94h7v3h-7z"/><path class="tw2" d="M32 122h4v4h-4zM133 115h4v4h-4zM170 139h4v4h-4zM342 54h2v2h-2zM297 164h3v3h-3zM313 174h3v8h-3zM310 177h9v3h-9z"/></g>
+<g class="p book" transform="translate(390 111)"><path fill="#151a73" d="M0 8h8V0h31v5h8v-5h31v8h8v51h-8v8H47v-4H39v4H8v-8H0z"/><path fill="#414ce0" d="M5 10h4V5h28v4h7v-4h28v5h5v45h-5v5H47v-4H39v4H9v-5H5z"/><path fill="#020208" d="M10 13h25v39H10zM46 13h25v39H46z"/><path fill="none" stroke="#8b91ff" stroke-width="2" d="M14 20q10-5 18 3M14 27q10-5 18 3M14 35q10-5 18 3M14 43q10-5 18 3M50 23q10-8 18-3M50 30q10-8 18-3M50 38q10-8 18-3M50 46q10-8 18-3M41 10v48"/></g>
+<g fill="#5b62ef"><path d="M442 167h4v13h-4zM437 172h14v4h-14zM422 230h3v10h-3zM417 234h13v3h-13zM435 243h3v10h-3zM430 247h13v3h-13z"/></g>
+<path d="M0 296h504v36H0z" fill="#080b20"/><path d="M0 295l12-8 9 5 8-12 9 9 10-5 10 12 12-8 9 9 10-5 12 7 11-10 10 9 10-4 9 9 12-7 12 8 10-7 13 8 13-8 10 8 12-6 12 8 13-8 10 8 12-6 12 8 12-9 12 8 12-7 12 8 12-9 10 8 12-7 12 8 12-9 11 7 12-7 10 7 12-8 10 8 10-6 10 8 10-8 12 8 9-5 10 9 9-6 12 8 9-6 11 8v12H0z" fill="#11164a"/>
+<g fill="#444bd0"><path d="M15 277h5v8h-5zM10 282h15v5H10zM23 286h5v9h-5zM44 279h5v10h-5zM65 282h5v9h-5zM88 284h5v10h-5zM128 280h5v12h-5zM159 282h5v11h-5zM194 284h5v10h-5zM235 282h5v11h-5zM280 283h5v10h-5zM325 281h5v12h-5zM369 282h5v11h-5zM414 282h5v12h-5zM459 281h5v12h-5z"/></g>
+<g class="p"><g transform="translate(26 267)"><path stroke="#6973ff" stroke-width="3" d="M0 12v31"/><path fill="#8d79ff" d="M-3 0h6v5h5v6H3v5h-6v-5h-5V5h5z"/><path fill="#ffdb83" d="M-2 5h4v5h-4z"/></g><g transform="translate(164 267)"><path stroke="#7079ff" stroke-width="3" d="M0 10v32"/><path fill="#9c83ff" d="M-3 0h6v5h5v6H3v5h-6v-5h-5V5h5z"/><path fill="#ffe18a" d="M-2 5h4v5h-4z"/></g><g transform="translate(393 267)"><path stroke="#7079ff" stroke-width="3" d="M0 10v32"/><path fill="#8c83ff" d="M-3 0h6v5h5v6H3v5h-6v-5h-5V5h5z"/><path fill="#ffe18a" d="M-2 5h4v5h-4z"/></g><g fill="#7868e8"><path d="M52 285h6v4h4v6h-4v4h-6v-4h-4v-6h4zM117 286h6v4h4v6h-4v4h-6v-4h-4v-6h4zM337 285h6v4h4v6h-4v4h-6v-4h-4v-6h4zM467 284h6v4h4v6h-4v4h-6v-4h-4v-6h4z"/></g></g>
+<g class="p" transform="translate(49 158)"><path fill="#11194e" d="M11 20h5V9h8V4h31v5h8v11h5v35h-5v12h-7v7H17v-7h-7V55H5V32h6z"/><path fill="#060711" d="M15 22V12h9V7h31v5h8v10h4v30h-7v12H18V52h-7V32h4z"/><path fill="#343a9f" d="M17 25h42v25H17zM13 33h4v20h-4zM59 33h4v20h-4z"/><path fill="#292e83" d="M16 53h45v12H16zM21 65h35v9H21z"/><path fill="#6973f5" d="M15 54h48v6H15zM21 61h36v5H21z"/><path fill="#343caa" d="M16 70h48v28H16z"/><path fill="#a3a9ff" d="M16 72h8v22h-8zM56 72h8v22h-8z"/><path fill="#1a246f" d="M21 77h35v16H21z"/><path fill="#101747" d="M13 98h53v9H13zM19 107h17v8H19zM45 107h17v8H45z"/><path fill="#3b48bc" d="M20 91h39v7H20zM19 107h17v7H19zM45 107h17v7H45z"/><path fill="#0c1238" d="M20 115h16v25H20zM46 115h16v25H46z"/><path fill="#4d59d2" d="M20 114h16v4H20zM46 114h16v4H46zM20 136h16v5H20zM46 136h16v5H46z"/></g>
+<g fill="#a7aaff" class="tw"><path d="M313 173h3v3h-3zM442 209h3v3h-3zM434 213h3v3h-3zM390 92h3v3h-3zM173 141h3v3h-3z"/></g></svg>
