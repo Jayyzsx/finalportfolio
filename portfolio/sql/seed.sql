@@ -33,3 +33,4 @@ INSERT INTO portfolio.project_image (project_id, image_url, sort_order) VALUES
 --         LEFT JOIN portfolio.project p ON p.course_id = c.course_id
 --         LEFT JOIN portfolio.project_image i ON i.project_id = p.project_id
 --         GROUP BY c.code, p.title ORDER BY c.code;
+   
